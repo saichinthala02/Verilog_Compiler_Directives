@@ -1,0 +1,52 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/saich/OneDrive/Desktop/vlsi_vrilog/Compiler_Directives
+vfull_adder
+Z1 !s110 1759202135
+!i10b 1
+!s100 zDJJYk8:=2@ZOBOjMK9iB2
+IO_6a^UVDNH3lMM9Bm>dB91
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1759170273
+8macro.v
+Fmacro.v
+L0 2
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1759202135.000000
+Z6 !s107 macro.v|macro_tb.v|
+Z7 !s90 -reportprogress|300|macro_tb.v|+define+BEH|
+!i113 1
+Z8 !s92 +define+BEH
+Z9 tCvgOpt 0
+vtest
+R1
+!i10b 1
+!s100 N2gMI4jZ2:U^j>1_Oom;L0
+INDPOPe`?f>9m8g7D7aG_k0
+R2
+R0
+R3
+8macro_tb.v
+Fmacro_tb.v
+L0 2
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
